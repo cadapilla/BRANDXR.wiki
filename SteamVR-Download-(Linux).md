@@ -7,6 +7,7 @@ Configure Steam and SteamVR
 Launch Steam and log in using your credentials.
 Navigate to the Store and search for "SteamVR".
 Click "Play Game" to install SteamVR.
+
 Step 2: Headset Setup
 
 Perform the initial headset setup (required only once for new headsets):
