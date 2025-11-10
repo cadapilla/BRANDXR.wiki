@@ -1,0 +1,1 @@
+After requesting and gaining access to NVIDIA's CloudXR SDK, you may reference the following guide: [[CloudXR Android Client](https://docs.nvidia.com/cloudxr-sdk/usr_guide/cxr_ovr_client.html)]
