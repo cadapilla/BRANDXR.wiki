@@ -37,4 +37,8 @@ Apply the mandatory fix from the [ALVR Linux Troubleshooting guide](https://gith
 4. When prompted with "open ALVR on your PC and click trust", click "Trust" on your PC. The headset should automatically connect and display mountains in the background, indicating successful SteamVR connection.
 
 
+
+
+**For Reference
+[See [BEHAVIOR1K Documentation](https://behavior.stanford.edu/behavior_components/vr.html#step-1-steam-and-steamvr-installation)]
 [See [ALVR Installation Guide](https://github.com/alvr-org/ALVR/wiki/Installation-guide)]
