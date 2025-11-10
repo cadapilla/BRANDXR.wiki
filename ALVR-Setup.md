@@ -30,8 +30,7 @@ Apply the mandatory fix from the [ALVR Linux Troubleshooting guide](https://gith
 
 ```~/.local/share/Steam/steamapps/common/SteamVR/bin/vrmonitor.sh %command%```
 
-4.The yellow warning message in ALVR can help you determine the correct path for your system.
-
+4. The yellow warning message in ALVR can help you determine the correct path for your system.
 
 **Establish Headset Connection**
 
@@ -44,5 +43,5 @@ Apply the mandatory fix from the [ALVR Linux Troubleshooting guide](https://gith
 
 
 **For Reference**
-[See [BEHAVIOR1K Documentation](https://behavior.stanford.edu/behavior_components/vr.html#step-1-steam-and-steamvr-installation)]
-[See [ALVR Installation Guide](https://github.com/alvr-org/ALVR/wiki/Installation-guide)]
+- See [BEHAVIOR1K Documentation](https://behavior.stanford.edu/behavior_components/vr.html#step-1-steam-and-steamvr-installation) 
+- See [ALVR Installation Guide](https://github.com/alvr-org/ALVR/wiki/Installation-guide)
