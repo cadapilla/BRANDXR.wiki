@@ -1,24 +1,5 @@
 Welcome to the BRANDXR wiki!
 
-Step 1: Steam and SteamVR Installation
+This wiki includes all necessary tutorials to begin streaming. As a guideline, both ALVR and CloudXR depend on the SteamVR application. The Steam setup is intuitive for Windows users, though Linux users may have some additional steps in their build. As most users will be building with a BRAND node read out in mind, know that this build will have comparable performance whether you are using a Windows or Linux PC. 
 
-Install Steam
-
-Windows: Download and install Steam from the [official Steam website](https://store.steampowered.com/).
-
-Linux: Install Steam using the package manager:
-
-
-sudo apt install steam
-Configure Steam and SteamVR
-
-Launch Steam and log in using your credentials.
-Navigate to the Store and search for "SteamVR".
-Click "Play Game" to install SteamVR.
-Step 2: Headset Setup
-
-Perform the initial headset setup (required only once for new headsets):
-
-Follow the on-screen setup instructions for adjusting straps and focus.
-When prompted for Wi-Fi setup, select "choose a network".
-Connect to the same Wi-Fi network as your PC.
+Because of the support that most games have on Windows, we suggest a multi-computer build where all BRAND node activity is hosted on the Linux GPC, reading a REDIS stream into the Windows PC you are streaming from. 
