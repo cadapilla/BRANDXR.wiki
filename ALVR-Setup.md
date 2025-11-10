@@ -1,6 +1,7 @@
 Launcher will allow you to manage old, current and new installations of ALVR streamer and allow to automatically install and upgrade to specific ALVR app version on headset
 
-**ALVR Installation
+
+**ALVR Installation**
 
 1. Download alvr_launcher_windows.zip (on Windows) or alvr_launcher_linux.tar.gz (on Linux) from the release [download page](https://github.com/alvr-org/ALVR/releases/latest) and extract into a path that contains only ASCII characters (english only) and has edit permissions without administrator or root rights.
 2. Run ALVR Launcher.exe (on Windows) or alvr_launcher_linux/ALVR Launcher (on Linux)
@@ -10,14 +11,16 @@ Launcher will allow you to manage old, current and new installations of ALVR str
 6. To install ALVR app on headset, use button Install APK
 7. In the list, to open streamer app (PC) press Launch. You will be greeted with a setup wizard. Follow the setup to set the firewall rules and other settings.
 
-**Configure ALVR Launcher
+
+**Configure ALVR Launcher**
 
 1. Open the ALVR Launcher.
 2. Click the "Launch" button to start the installation wizard.
 3. Click "Next" through all wizard steps and select "Finish" at completion.
 4, Click "Launch" again, then select "Launch SteamVR" when prompted.
 
-**Configure SteamVR Launch Settings (Mandatory Fix)
+
+**Configure SteamVR Launch Settings (Mandatory Fix)**
 
 Apply the mandatory fix from the [ALVR Linux Troubleshooting guide](https://github.com/alvr-org/ALVR/wiki/Linux-Troubleshooting) to prevent black screen issues:
 
@@ -29,7 +32,8 @@ Apply the mandatory fix from the [ALVR Linux Troubleshooting guide](https://gith
 
 4.The yellow warning message in ALVR can help you determine the correct path for your system.
 
-**Establish Headset Connection
+
+**Establish Headset Connection**
 
 1. Install ALVR on your Quest headset: Download and install the ALVR app from the Meta Quest Store.
 2. Re-open the ALVR launcher on your PC.
@@ -39,6 +43,6 @@ Apply the mandatory fix from the [ALVR Linux Troubleshooting guide](https://gith
 
 
 
-**For Reference
+**For Reference**
 [See [BEHAVIOR1K Documentation](https://behavior.stanford.edu/behavior_components/vr.html#step-1-steam-and-steamvr-installation)]
 [See [ALVR Installation Guide](https://github.com/alvr-org/ALVR/wiki/Installation-guide)]
