@@ -1,7 +1,7 @@
 Install Steam using the package manager:
 
+```sudo apt install steam```
 
-sudo apt install steam
 Configure Steam and SteamVR
 
 Launch Steam and log in using your credentials.
